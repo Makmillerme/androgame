@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+next-env.d.ts
+
+# nextron / electron build outputs
+/app/
+/dist/
+*.tsbuildinfo
+
+# local tooling / agent state
+.serena/
+.cursor/projects/
+*.local
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE (keep shared .vscode if useful; ignore personal)
+.idea/
+
+# Android platform-tools binaries (large; install via PATH or drop into resources/)
+resources/platform-tools/
+
+# optional: leave scrcpy-server.jar to postinstall
+# resources/scrcpy-server.jar
+
+# Local Cursor / VS Code agent config (not part of the app)
+.cursor/
+.vscode/
+

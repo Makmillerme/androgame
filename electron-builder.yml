@@ -1,0 +1,22 @@
+appId: com.androgame.app
+productName: AndroGame
+copyright: Copyright © 2026 AndroGame
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - from: .
+    filter:
+      - package.json
+      - app
+      - main
+      - node_modules/@yume-chan/fetch-scrcpy-server/server.bin
+extraResources:
+  - from: resources/platform-tools
+    to: platform-tools
+    filter:
+      - "**/*"
+publish: null
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
